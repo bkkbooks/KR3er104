@@ -1,0 +1,123 @@
+canonical_identifier: bkk:krp/KR3er104/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3er104/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫病簡要
+  identifiers:
+    krp: KR3er104
+  tags:
+    kr-categories: KR3er
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er104.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3er104_000-jc.yaml, hash: 'sha256:2603486c2b32952629da787cb19741d8b9b907ad345cef165a4982571da24f15'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3er104_000-jc.markers.yaml, hash: 'sha256:fa4ed776144fdc7c2fb84f17bb411e1eb6c4eda1b87acfbc1f99b4a71735a781'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3er104_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 269
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3er104_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 289
+  label: 舌苔
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3er104_jc_000-d4.h1s1
+    span:
+    - body
+    - 289
+    - 603
+  label: 傷寒
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3er104_jc_000-d5.h1s1
+    span:
+    - body
+    - 603
+    - 1059
+  label: 案數則
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3er104_jc_000-d6.h1s1
+    span:
+    - body
+    - 1059
+    - 2002
+  label: 溫邪
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3er104_jc_000-d7.h1s1
+    span:
+    - body
+    - 2002
+    - 2786
+  label: 風溫
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3er104_jc_000-d8.h1s1
+    span:
+    - body
+    - 2786
+    - 4007
+  label: 熱人血室
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3er104_jc_000-d9.h1s1
+    span:
+    - body
+    - 4007
+    - 6205
+  label: 痢
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3er104_jc_000-d10.h1s1
+    span:
+    - body
+    - 6205
+    - 9189
+  label: 暑伏暑
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3er104_jc_000-d11.h1s1
+    span:
+    - body
+    - 9189
+    - 9672
+  label: 瘄
+  type: section
+  level: 1
+hash: sha256:3161ea56d60c6df86209bb013557b8edcd37bccf2e1f3018bacb97ada8c6c8e9
